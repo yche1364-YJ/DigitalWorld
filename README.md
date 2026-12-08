@@ -46,6 +46,27 @@ A **golden record** falls from the saucer and lands in the field. Night falls, t
 
 ---
 
+## World Rules
+
+| | |
+|---|---|
+| **Real principle: center-pivot irrigation** | A sprinkler arm turns 360° around a central well, pumping groundwater and leaving perfect circles on the desert floor. |
+| **Invented rule: the pivot arm becomes a tonearm** | Crop rows act as grooves, and every rotation "plays" the field. The harvest vehicle writes new messages into the crops. Aliens reply by reshaping the circles. |
+
+**Farming = Recording · Harvesting = Playback**
+
+## Reality + Imagination: Baudrillard's *Simulacra and Simulation*
+
+> "The map precedes the territory."
+
+The fields only look like records in satellite images: the map. We designed from that image, then made the land behave like it. The Golden Record is already a simulation of Earth, a curated copy for a listener who may not exist. In our world, the copy replaces the original: the land becomes the record.
+
+**The design decision.** We did not model the fields from the ground. We took a top-down capture, detected 79 circles in it, textured a disc with each field's own aerial image, and raycast every disc back onto its exact place on the terrain. The image covers the land, then starts to glow, float and pulse to the music: the audience sees the map, no longer the territory.
+
+**How it changed our concept.** We stopped asking what the land does, and asked what its image says. Not representing Arizona, but designing a new reality with its own rules.
+
+---
+
 ## Team
 
 | Member | Role |
@@ -248,8 +269,11 @@ If you open `AZ_Records.usd` from this repository alone, the cameras, lighting, 
 
 ## References
 
+- Baudrillard, J. (1994). *Simulacra and Simulation* (S. F. Glaser, Trans.). University of Michigan Press.
 - NASA JPL, *Voyager: The Golden Record*. https://voyager.jpl.nasa.gov/golden-record/
 - NASA Chandra X-ray Center, *Vela Pulsar Sonification*. https://chandra.si.edu/sound/vela.html
+- NASA, *Voyager Mission*. https://science.nasa.gov/mission/voyager/
+- Google Earth. Satellite imagery of center-pivot fields, Willcox and Bowie area, Cochise County, Arizona.
 - Pixar, *OpenUSD documentation*. https://openusd.org
 - NVIDIA, *Omniverse USD Composer documentation*. https://docs.omniverse.nvidia.com
 - NVIDIA, *PhysX*. https://nvidia-omniverse.github.io/PhysX/
