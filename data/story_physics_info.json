@@ -1,0 +1,24 @@
+{
+ "arms": {
+  "Record_A": "/Story/Physics/Joints/Arm_Record_A",
+  "Record_B": "/Story/Physics/Joints/Arm_Record_B",
+  "Record_C": "/Story/Physics/Joints/Arm_Record_C",
+  "Gold": "/Story/Physics/Joints/Arm_Gold"
+ },
+ "records": {
+  "Record_A": "/Story/Physics/Joints/Spin_Record_A",
+  "Record_B": "/Story/Physics/Joints/Spin_Record_B",
+  "Record_C": "/Story/Physics/Joints/Spin_Record_C"
+ },
+ "gold": {
+  "body": "/Story/Physics/GoldBody",
+  "joint": "/Story/Physics/Joints/Spin_Gold",
+  "drop_y": 12000.0,
+  "ground_top": -18644.476375233393,
+  "center": [
+   428818.68104553345,
+   -18204.476375233393,
+   252765.98253425083
+  ]
+ }
+}

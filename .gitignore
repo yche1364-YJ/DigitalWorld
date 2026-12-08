@@ -1,0 +1,23 @@
+# Omniverse / USD Composer temporary files
+.thumbs/
+*.tmp
+*.bak
+*.usd.lock
+
+# Python cache
+__pycache__/
+
+# Windows and Mac system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Large files kept out of GitHub (download the full project zip instead)
+layers/story_tractor_wheels.usd
+assets/*/
+!assets/Song/
+assets/*.hdr
+assets/*.3mf
+assets/voyager-golden-disc-project.usd
+data/*.png
+!data/circle_capture.png

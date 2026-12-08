@@ -1,0 +1,40 @@
+{
+  "camera_path": "/OmniverseKit_Persp",
+  "world_matrix": [
+    [
+      -0.999970168265041,
+      0.0,
+      0.0077241556164284264,
+      0.0
+    ],
+    [
+      0.007667033296721113,
+      0.12139141879576931,
+      0.9925751054923644,
+      0.0
+    ],
+    [
+      -0.0009376462092775568,
+      0.9926047166131894,
+      -0.1213877974791375,
+      0.0
+    ],
+    [
+      -176890.11608586725,
+      3915541.80446953,
+      -350757.72920698294,
+      1.0
+    ]
+  ],
+  "projection": "perspective",
+  "focal_length": 44.29999923706055,
+  "horizontal_aperture": 20.954999923706055,
+  "vertical_aperture": 15.290800094604492,
+  "resolution": [
+    1292,
+    720
+  ],
+  "up_axis": "Y",
+  "meters_per_unit": 0.01,
+  "stage_file": "C:\\Projects\\Nvidia\\AZ_Records\\DigitalWorld\\AZ_Records.usd"
+}

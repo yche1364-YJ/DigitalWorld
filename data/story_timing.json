@@ -1,0 +1,19 @@
+{
+  "arm_start": 22.0,
+  "arm_start_override": {
+    "Gold": 38.0
+  },
+  "sweep_start": {
+    "Record_A": 34.0,
+    "Record_B": 38.0,
+    "Record_C": 42.0
+  },
+  "sweep_dur": 4.0,
+  "sweep_amp": 85.0,
+  "sweep_blend": 1.5,
+  "spin_start": {
+    "Record_A": 41.69,
+    "Record_B": 44.0,
+    "Record_C": 48.72
+  }
+}
