@@ -280,6 +280,7 @@ If you open `AZ_Records.usd` from this repository alone, the cameras, lighting, 
 - Cesium, *Cesium for Omniverse* and Google Photorealistic 3D Tiles. https://cesium.com/platform/cesium-for-omniverse/
 - ElevenLabs, *Sound Effects* and *Text to Speech*. https://elevenlabs.io
 - Meshy, AI 3D model generation. https://www.meshy.ai
+- memeliciouss, *Voyager-golden-disc* 3D model, via Sketchfab, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: gold material, scaled and animated. https://sketchfab.com/3d-models/voyager-golden-disc-d31e1611ce4d4a0bb356321142942fb6
 - INP Tech., *Classic Record Player* 3D model, via Free3D. https://free3d.com
 - Poly Haven, *Rogland Clear Night* HDRI. https://polyhaven.com/a/rogland_clear_night
 - Daniel Greis, *Earth*. SoundQ Music library (20th Century / Film Score, Orchestral).
